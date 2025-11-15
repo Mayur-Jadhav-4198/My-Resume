@@ -1,0 +1,45 @@
+.Card {
+    width: 30%; /* Set the width to 30% of the parent container */
+    height: auto; /* Allow height to adjust automatically */
+    margin: 20px auto; /* Center the card horizontally */
+    border-radius: 50%; /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    overflow: hidden; /* Ensure content stays within rounded corners */
+    background-color: #ffffff; /* White background for the card */
+    text-align: center; /* Center-align content */
+    display: flex; /* Use flexbox for centering */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+}
+
+.Card img {
+    width: 100%; /* Make the image span the full width of the card */
+    height: 100%; /* Ensure the image fills the card */
+    object-fit: cover; /* Crop the image to fit within the circle */
+    border-radius: 50%; /* Ensure the image is circular */
+}
+  
+.Card-Title {
+    font-size: 1.5rem; /* Larger font size for the title */
+    font-weight: bold; /* Bold text */
+    color: #f7f4f4; /* Light gray for readability */
+    margin:0px 300px 0px 450px;  /* Add spacing above and below the title */
+    font-style: italic; /* Make the title text italic */
+    text-shadow: 2px 2px 4px rgb(1, 255, 251); /* Add a subtle shadow */
+}
+
+.Card-text {
+    font-size: 0.9rem; /* Slightly smaller font size for the text */
+    color: #f5f0f0; /* Medium gray for the text */
+    line-height: 1.6; /* Improve readability with line height */
+    padding: 0 16px 16px; /* Add padding inside the card */
+    font-style: italic; /* Make the text italic */
+}
+
+/* Media Query for Smaller Screens */
+@media (max-width: 768px) {
+    .Card {
+        width: 50%; /* Increase width for smaller screens */
+        margin: 10px auto; /* Adjust margins */
+    }
+}

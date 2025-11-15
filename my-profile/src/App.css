@@ -1,42 +1,28 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+.body {
+    background: url('./assets/BG.jpg') no-repeat center center fixed; /* Set BG.jpg as the background */
+    background-size: cover; /* Ensure the image covers the entire viewport */
+    filter: blur(8px); /* Apply a blur effect */
+    -webkit-filter: blur(8px); /* Ensure compatibility with WebKit browsers */
+    height: 100vh; /* Make sure it covers the full viewport height */
+    width: 100vw; /* Make sure it covers the full viewport width */
+    position: fixed; /* Fix the background in place */
+    z-index: -1; /* Send the background behind other content */
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.content {
+    position: relative; /* Position content above the background */
+    z-index: 1; /* Ensure it is above the blurred background */
+    display: flex; /* Use flexbox for layout */
+    flex-direction: column; /* Stack items vertically */
+    justify-content: center; /* Center content vertically */
+    align-items: center; /* Center content horizontally */
+    height: 100vh; /* Full viewport height */
+    padding: 20px; /* Add padding for smaller screens */
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
+/* Media Query for Smaller Screens */
+@media (max-width: 768px) {
+    .content {
+        padding: 10px; /* Reduce padding */
+    }
 }
